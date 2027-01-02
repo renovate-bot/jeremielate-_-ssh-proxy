@@ -441,7 +441,7 @@ version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fa961b519f0b462e3a3b4a34b64d119eeaca1d59af726fe450bbba07a9fc0a1"
 dependencies = [
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1411,7 +1411,7 @@ dependencies = [
  "log",
  "netlink-packet-core",
  "netlink-sys",
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1555,7 +1555,7 @@ dependencies = [
  "log",
  "rand",
  "sha2",
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
  "tokio",
  "windows",
  "windows-strings",
@@ -1938,7 +1938,7 @@ dependencies = [
  "ssh-encoding",
  "ssh-key",
  "subtle",
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
  "tokio",
  "typenum",
  "universal-hash",
@@ -2309,7 +2309,7 @@ dependencies = [
  "rtnetlink",
  "russh",
  "serde",
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
  "tokio",
  "tracing",
  "tracing-subscriber",
@@ -2370,11 +2370,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.20"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec86235f5fcc2a73650310756d2ac5b138a5780bbbdfae3eeccec992c435ba4f"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.20",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -2390,13 +2390,14 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.20"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc04cd3e1236dd4a98afca4569f2deb3f120e5422a4023be2cb683f8486292af"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
  "syn 3.0.2",
+ "unicode-ident",
 ]
 
 [[package]]
@@ -2525,7 +2526,7 @@ dependencies = [
  "log",
  "nix 0.31.3",
  "serde_json",
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
  "tokio",
  "tokio-util",
  "windows-sys",
@@ -2812,7 +2813,7 @@ dependencies = [
  "futures",
  "libloading",
  "log",
- "thiserror 2.0.20",
+ "thiserror 2.0.32",
  "windows-sys",
 ]
 
